@@ -1,1 +1,0 @@
-function gala:jefe/aparece

@@ -1,0 +1,4 @@
+summon firework_rocket ~3 ~1 ~0 {LifeTime:25,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"large_ball",colors:[I;16766720,16777215],has_twinkle:true}]}}}}
+summon firework_rocket ~-3 ~1 ~0 {LifeTime:25,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"star",colors:[I;16711807,16777215],has_twinkle:true}]}}}}
+summon firework_rocket ~0 ~1 ~3 {LifeTime:25,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"burst",colors:[I;65535,16777215],has_twinkle:true}]}}}}
+summon firework_rocket ~0 ~1 ~-3 {LifeTime:25,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"large_ball",colors:[I;5635925,16777215],has_twinkle:true}]}}}}

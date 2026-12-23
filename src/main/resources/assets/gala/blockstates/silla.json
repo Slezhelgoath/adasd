@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "gala:block/silla", "y": 0}, "facing=east": {"model": "gala:block/silla", "y": 90}, "facing=south": {"model": "gala:block/silla", "y": 180}, "facing=west": {"model": "gala:block/silla", "y": 270}}}

@@ -1,4 +1,4 @@
-fill ~-10 ~1 ~24 ~10 ~11 ~24 red_wool
+fill ~-10 ~1 ~24 ~10 ~11 ~24 gala:cortina
 tp @a[tag=gala_host] ~ ~1 ~29 180 0
 gamemode spectator @a[tag=!gala_host]
 tp @a[tag=!gala_host,tag=!gala_in] ~ ~6 ~6 facing ~ ~3 ~30

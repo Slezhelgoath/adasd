@@ -1,6 +1,5 @@
 summon armor_stand ~9 ~1 ~8 {Tags:["gala_aron"],CustomName:'"Aron (?)"',CustomNameVisible:1b}
-gamemode spectator @a
-tp @a ~5 ~2 ~5 facing ~9 ~1 ~8
+execute as @a at @s run tp @s ~ ~ ~ facing entity @e[type=armor_stand,tag=gala_aron,limit=1]
 effect give @a minecraft:slowness 5 4 true
 title @a times 10 60 15
 title @a subtitle {"text":"..."}
